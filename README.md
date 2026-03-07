@@ -1,1 +1,2 @@
-# db
+# Database
+Rootフォルダに置いてからbackendを実行してください
